@@ -1,8 +1,5 @@
 # Boombox Warplet
 
-Cosmic Whack-a-Mole mini-app for **Base Mainnet** and **Farcaster**. Hit Warplets, stack multipliers, cash out or risk the next round.
-
-Configured per the [Base app quickstart](https://docs.base.org/apps/quickstart/build-app): `baseAccount` connector, Base Mainnet only, SSR-safe wagmi + cookie storage.
 
 ## Contracts (Base Mainnet v2)
 
