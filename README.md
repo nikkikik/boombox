@@ -4,7 +4,7 @@ Cosmic Whack-a-Mole mini-app for **Base Mainnet** and **Farcaster**. Hit Warplet
 
 Configured per the [Base app quickstart](https://docs.base.org/apps/quickstart/build-app): `baseAccount` connector, Base Mainnet only, SSR-safe wagmi + cookie storage.
 
-## Contracts (Base Mainnet v2)
+## Contracts (Base Mainnet v2)bv
 
 | Contract | Address |
 |----------|---------|
